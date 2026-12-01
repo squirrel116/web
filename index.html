@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>20253284 오준영</title>
+
+    <!-- TODO: 본인 학번에 맞게 외부 CSS 파일명 수정 (예: style_20261234.css) -->
+    <link rel="stylesheet" href="style_20253284.css" />
+  </head>
+
+  <body>
+    <div id="travel">
+      <header class="top-bar">
+        <p id="welcome-msg"></p>
+        <button type="button" id="theme-btn">다크 모드</button>
+      </header>
+
+      <div class="title-text">
+        <h2 class="webfont1">웹 활용 및 실습 과제</h2>
+        <p class="webfont2">
+          The key is not to prioritize what's on your schedule, but to schedule
+          your priorities.
+        </p>
+        <p class="webfont2">
+          시간은 우리가 원하는 것을 얻기 위해 사용해야 할 가장 소중한 자원이다.
+          스티븐 R.코비
+        </p>
+      </div>
+
+      <div class="travel-list">
+        <div class="travel-card">
+          <a href="#">
+            <img src="images/project/childch.png" alt="본인 사진" />
+            <h3>자기 소개</h3>
+            <ul>
+              <!-- TODO: 본인 정보로 수정 -->
+              <li>이름 : 본인 이름</li>
+              <li>학번 : 본인 학번</li>
+              <li>e-mail : 본인 이메일</li>
+            </ul>
+          </a>
+        </div>
+
+        <div class="travel-card">
+          <a href="#" class="line01">
+            <div class="spinner container1"></div>
+            <h3 style="padding-top: 15px">애니메이션 CSS3</h3>
+            <p>animation-name</p>
+            <p>animation-duration</p>
+            <p>animation-iteration-count</p>
+            <p>animation-timing-function</p>
+          </a>
+        </div>
+
+        <div class="travel-card1">
+          <div class="clover">
+            <img class="spring" src="images/project/spring.jpg" alt="봄" />
+            <img class="summer" src="images/project/summer.jpg" alt="여름" />
+            <img class="autumn" src="images/project/autumn.jpg" alt="가을" />
+            <img class="winter" src="images/project/winter.jpg" alt="겨울" />
+            <h3 style="padding-top: 15px">클로버 모양 만들기</h3>
+          </div>
+        </div>
+
+        <div class="travel-card">
+          <a href="#">
+            <img src="images/project/image02.png" alt="감상문 이미지" />
+            <h3>감상문 작성</h3>
+            <p>과제를 작성하면서 느낀점 작성</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabletitle" style="clear: both">
+      <!-- TODO: id="calendar-본인학번" 으로 수정 -->
+      <table id="calendar-20253284">
+        <p class="year webfont1">2026년</p>
+        <span class="month webfont1"> <mark>11</mark></span>
+        <thead>
+          <tr>
+            <th class="holiday">Sunday</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td class="holiday">1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td>5</td>
+            <td>6</td>
+            <td class="backimg">
+              7<span style="font-size: 10px; font-variant-position: super"
+                >입동</span
+              >
+            </td>
+          </tr>
+
+          <tr>
+            <td class="holiday">8</td>
+            <td>
+              9<span style="font-size: 10px; font-variant-position: super"
+                >음10.1</span
+              >
+            </td>
+            <td>10</td>
+            <td>11</td>
+            <td>12</td>
+            <td>13</td>
+            <td>14</td>
+          </tr>
+
+          <tr>
+            <td class="holiday">15</td>
+            <td id="birthday">
+              16<img class="birthday" src="images/project/1038744.png" alt="생일 아이콘" />
+            </td>
+            <td>17</td>
+            <td id="today">18</td>
+            <td>19</td>
+            <td>20</td>
+            <td>21</td>
+          </tr>
+
+          <tr>
+            <td class="holiday">22</td>
+            <td>23</td>
+            <td>24</td>
+            <td>25</td>
+            <td>26</td>
+            <td>27</td>
+            <td>28</td>
+          </tr>
+
+          <tr>
+            <td class="holiday">29</td>
+            <td>30</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div id="date-info">📅 달력의 날짜를 클릭하면 상세 정보가 표시됩니다.</div>
+
+      <div id="cell-memo-bar" style="display: none;">
+        <span id="memo-target-label"></span>
+        <input
+          type="text"
+          id="cell-memo-input"
+          placeholder="이 날짜에 남길 짧은 메모 입력"
+        />
+        <button type="button" id="save-memo-btn">저장</button>
+        <button type="button" id="delete-memo-btn">삭제</button>
+      </div>
+
+
+
+    <div id="lightbox">
+      <img id="lightbox-img" src="" alt="확대 이미지" />
+    </div>
+
+    <!-- TODO: 본인 학번에 맞게 외부 JS 파일명 수정 (예: script_20261234.js) -->
+    <script src="script_20253284.js"></script>
+  </body>
+</html>
